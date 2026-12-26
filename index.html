@@ -1,47 +1,87 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Crimson Arcane builds independent software, from games and fitness trackers to everyday tools.">
-<title>Crimson Arcane — Independent Software Studio</title>
-<link rel="stylesheet" href="style.css">
-<script defer src="studio.js"></script>
-</head>
-<body>
-<header class="shell bar">
-  <a class="brand" href="#top"><span class="mark" aria-hidden="true">✦</span> Crimson Arcane</a>
-  <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#studio">Studio</a></nav>
-</header>
-<main id="top">
-  <section class="shell hero" aria-labelledby="title">
-    <div class="hero-copy">
-      <p class="eyebrow">Independent software studio</p>
-      <h1 id="title">Crimson<br><em>Arcane</em></h1>
-      <p class="intro">We build games, fitness trackers and everyday tools across platforms.</p>
-      <a class="button" href="#work">Explore our apps <span aria-hidden="true">↘</span></a>
-    </div>
-    <div class="art" aria-hidden="true"><canvas id="orb"></canvas><div class="crosshair"></div></div>
-  </section>
-  <section id="work" class="shell work" aria-labelledby="work-title">
-    <div class="section-head"><h2 id="work-title">Selected work</h2><div class="filters" aria-label="Filter projects">
-      <button type="button" data-filter="all" aria-pressed="true">All</button>
-      <button type="button" data-filter="games" aria-pressed="false">Games</button>
-      <button type="button" data-filter="fitness" aria-pressed="false">Fitness</button>
-      <button type="button" data-filter="tools" aria-pressed="false">Tools</button>
-    </div></div>
-    <div class="projects">
-      <article class="project garden" data-kind="games"><div class="tile" aria-hidden="true"><i></i><i></i><i></i></div><div class="project-copy"><p class="eyebrow">Game</p><h3>Moss and Stones</h3><p>Tend a miniature garden at your own pace. Plant, water and arrange stones.</p></div></article>
-      <article class="project fitness" data-kind="fitness"><div class="tile" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="project-copy"><p class="eyebrow">Fitness</p><h3>FitLog</h3><p>Log your workouts and keep a record of the training you put in.</p></div></article>
-      <article class="project tasks" data-kind="tools"><div class="tile" aria-hidden="true"><i></i><i></i><i></i></div><div class="project-copy"><p class="eyebrow">Productivity</p><h3>TaskForge</h3><p>Plan your day and keep track of what needs doing.</p></div></article>
-    </div>
-  </section>
-  <section id="studio" class="shell about">
-    <p class="eyebrow">The studio</p><h2>Software for work, play and everything you do in between.</h2>
-    <p>Crimson Arcane is an independent studio making apps for phones, desktops and the web. Our projects range from quiet games to practical tools for training and planning.</p>
-    <a class="button" href="mailto:crimsonarcane2@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
-  </section>
-</main>
-<footer class="shell bar footer"><a class="brand" href="#top"><span class="mark" aria-hidden="true">✦</span> Crimson Arcane</a><a href="https://benjaminbedasi.github.io/CrimsonArcanePrivacyPolicy/">Privacy policy</a></footer>
-</body>
-</html>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Crimson Arcane — Benjamin Bedasi</title>
+<style>
+*{box-sizing:border-box}body{background:#111112;color:#faf7ef;font:16px Arial;margin:auto;width:91%;max-width:1500px}a,button{color:inherit;text-decoration:none}nav,footer,.row{display:flex;align-items:center;gap:22px}nav,footer{padding:25px 0;border-bottom:1px solid #444;font-size:14px}strong{margin-right:auto}b{color:#ff534c}h1{font-size:min(12.75vw,210px);letter-spacing:-.085em;margin:5vw 0 0;line-height:.95}p{color:#bdbbb9;line-height:1.55;max-width:57ch}header p{font-size:clamp(18px,1.6vw,26px);margin-bottom:4vw}main{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}article{display:flex;flex-direction:column;min-width:0}figure{margin:0;aspect-ratio:1.06;position:relative;overflow:hidden;border-radius:18px;display:grid;place-items:center;color:#111;background:#bccdc3}figure img{position:absolute;width:290%;left:50%;top:50%;transform:translate(-50%,-50%)}figure.full img{width:100%}small,em{font:12px monospace;letter-spacing:.08em;text-transform:uppercase}em{position:absolute;top:18px;left:18px}button{cursor:pointer;background:#111;color:white;border:none;border-radius:50%;width:38px;height:38px;font-size:21px}button:hover,.link:hover,nav a:hover,footer a:hover{color:#ff534c}h2{font-size:clamp(24px,2.6vw,44px);letter-spacing:-.055em;margin:0 auto 0 0}.row{margin:22px 0 12px;gap:8px}article p{margin:10px 0 22px}aside{margin-top:auto;display:flex;gap:7px;flex-wrap:wrap}.link{padding:13px 18px;border:1px solid #555;border-radius:30px;font-size:14px}
+.candy{background:radial-gradient(circle,#ffc4e7,#ff779d)}.board{width:72%;display:grid;grid-template-columns:repeat(8,1fr);gap:3%;padding:4%;background:#561a59;border-radius:9%;transform:rotate(-9deg);box-shadow:0 12px #39133d,0 22px 32px #81225880}.gem{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 33% 23%,white 3%,transparent 21%),var(--c);box-shadow:inset 0 -4px 4px #54003766, inset 0 2px 3px #ffffff99}.g1,.g3{border-radius:26%}.g2,.g4{transform:rotate(45deg) scale(.82);border-radius:22%}.mono{background:#b1afff}.disc{width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#b1afff 2%,#111 2% 3%,#ff5748 3% 29%,transparent 29%),repeating-radial-gradient(#0005 0 1px,transparent 2px 4px),conic-gradient(#111,#555,#111,#080808,#666,#111);box-shadow:8px 20px 28px #251f6080;display:grid;place-items:center;color:white;font-weight:900;letter-spacing:-.06em;padding-bottom:12%;animation:spin 22s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.wave{display:flex;gap:3px;align-items:center;height:60%;width:80%}.wave i{background:#111;flex:1;border-radius:10px}section{margin:7vw 0 0;border-block:1px solid #444;padding:6vw 0;display:flex;align-items:center;gap:6vw}section img{width:34%;border-radius:18px}section h2{margin-top:14px;font-size:clamp(38px,5vw,78px)}section p{font-size:18px}footer{margin-bottom:32px}.note{font-size:13px;max-width:none;margin-top:26px}@media(max-width:800px){main{grid-template-columns:1fr;gap:45px}section{display:block;padding:45px 0}section img{width:100%;margin-bottom:24px}header{padding:30px 0}nav,footer{gap:12px;font-size:12px}}@media(prefers-reduced-motion:reduce){.disc{animation:none}}
+html{scroll-behavior:smooth}body{background:#100b12;color:#fff0f5;font-family:system-ui,sans-serif;max-width:1320px}nav,footer,section{border-color:#482939}nav strong{font-size:16px;letter-spacing:-.04em}b,small,nav a:hover,footer a:hover{color:#ff618c}nav b{font-size:23px;vertical-align:middle}header{display:grid;grid-template-columns:49% 51%;align-items:center;padding:0}header>div:first-child{padding:60px 0;z-index:1}h1{font-size:min(12vw,175px);line-height:.81;letter-spacing:-.09em;margin:25px 0 36px}h1 i,h3 i,section h2 i{font-family:Georgia,serif;font-weight:400;color:#ff6894;background:linear-gradient(115deg,#ff406e,#ff97c4);background-clip:text;-webkit-text-fill-color:transparent}header p{max-width:34ch;margin:0 0 28px;font-size:clamp(17px,1.55vw,22px)}p{color:#d1bbc7}small{font-weight:bold;letter-spacing:.13em}.art{position:relative;aspect-ratio:1;background:radial-gradient(#851c49,#411331 34%,#220e24 53%,transparent 71%)}canvas{width:100%;height:100%;position:absolute;inset:0}.art span{position:absolute;inset:7%;border:1px solid #ff73932e;border-radius:50%;animation:spin 24s linear infinite;pointer-events:none}.art span:before,.art span:after{content:'✦';position:absolute;top:50%;left:0;transform:translate(-50%,-50%);font-size:25px;color:#ff85ab;text-shadow:0 0 16px #ff256b}.art span:after{left:100%;font-size:15px}.cta{display:inline-flex;gap:28px;background:#ff5985;color:#200916;border-radius:40px;padding:14px 23px;font-size:15px;font-weight:700;box-shadow:0 6px 36px #ff286334;transition:.25s}.cta:hover{transform:translateY(-3px);background:#ff91b1;box-shadow:0 8px 40px #ff286365}
+#apps{border-top:1px solid #482939;padding:52px 0 32px}h3{font-size:clamp(44px,5vw,76px);letter-spacing:-.065em;margin:8px 0 0;line-height:1.1}article{background:linear-gradient(150deg,#291623,#180f19);padding:10px 10px 24px;border-radius:26px;border:1px solid #432738;transition:.35s}article:hover{transform:translateY(-6px);border-color:#ff618c}article>*:not(figure){margin-inline:12px}article p{font-size:15px}article small{font-size:10px}button,.link{background:#301928;border:1px solid #714156;color:#ffe9f3;transition:.25s}button:hover,.link:hover{background:#ff618c;color:#180812}.link{padding:12px 15px;font-weight:600;font-size:13px}figure em{background:#160b1ece;color:white;left:12px;top:12px;padding:7px 11px;border-radius:20px;font-size:10px}.board{animation:float 5s ease-in-out infinite}.mono{background:radial-gradient(at 70% 20%,#ffe2fa,#b398ff 55%,#795be5)}.wave i{animation:pulse .8s ease-in-out infinite alternate}.wave i:nth-child(3n){animation-duration:.48s}.wave i:nth-child(even){animation-delay:-.5s}@keyframes pulse{to{transform:scaleY(.38)}}@keyframes float{50%{transform:translateY(-3%) rotate(-5deg)}}section{background:radial-gradient(ellipse at left,#48132f,transparent 63%);padding-inline:4vw;border-radius:26px}section img{border-radius:50% 50% 15px 15px;aspect-ratio:4/5;object-fit:cover;box-shadow:0 0 50px #ff387124}section p{font-size:16px}
+@media(max-width:1000px){main{grid-template-columns:1fr}article{display:grid;grid-template-columns:45% 1fr;align-content:center;gap:10px;padding:12px}figure{grid-row:1/5;align-self:center}aside{align-self:start}h2{font-size:30px}}
+@media(max-width:680px){nav strong{font-size:14px}header{display:flex;flex-direction:column;align-items:stretch}header>div:first-child{padding:42px 0 0}h1{font-size:22vw;margin:22px 0 26px}header p{margin-bottom:20px}.art{width:90%;align-self:center;margin:-12px 0 4px}main{gap:24px}article{display:flex;gap:0;padding:9px 9px 24px}figure{width:100%}section{padding:26px 20px}section img{width:72%;display:block;margin:0 auto 30px}#apps{padding:32px 0 20px}small{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.art{background:radial-gradient(ellipse,#65163888,transparent 68%)}
+.story{border-top:1px solid #482939;padding:clamp(60px,8vw,120px) 0}.note{margin-bottom:65px}.story h3{margin:22px 0 36px}.lead{font-size:clamp(19px,2vw,27px);max-width:55ch}.moments,.lab{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.moments{margin-top:48px}.moments>div{padding:28px;background:linear-gradient(150deg,#1c312a,transparent);border-radius:22px}.moments>div:nth-child(2){background:linear-gradient(150deg,#491431,transparent)}.moments>div:last-child{background:linear-gradient(150deg,#2d2152,transparent)}.moments b{color:#ffe7ef;font:13px monospace}h4,summary{font-size:clamp(21px,2vw,29px);letter-spacing:-.04em;margin:30px 0 0}.lab{grid-template-columns:1fr 1fr;gap:6vw}.lab h4{border-top:1px solid #573043;padding-top:22px}.lab h4:first-child{margin:0}.signal{height:160px;position:relative;overflow:hidden}.signal i{position:absolute;width:35%;height:64%;top:18%;left:calc(var(--n)*1.6%);border:1px solid #ff5b9188;border-radius:50%;transform:rotate(calc(var(--n)*5deg));animation:flow 5s ease-in-out infinite alternate;animation-delay:calc(var(--n)*-.12s)}@keyframes flow{to{transform:rotate(calc(var(--n)*5deg + 90deg)) scale(.65)}}
+details{border-top:1px solid #482939;padding:24px 0}summary{cursor:pointer;display:flex;justify-content:space-between;margin:0;font-weight:600}summary:after{content:'+';color:#ff618c}details[open] summary:after{content:'−'}details p{max-width:70ch;font-size:18px}
+#creator{padding:34px 4%;margin:0;gap:32px;display:flex}#creator img{width:128px;height:128px;border-radius:50%;margin:0}#creator h2{font-size:32px}#creator p{font-size:15px;max-width:72ch}
+@media(max-width:760px){.moments,.lab{grid-template-columns:1fr}.signal{max-width:340px}.lab br{display:none}.lab br:after{content:' ' }#creator{display:block;padding:28px}#creator img{width:90px;height:90px;margin-bottom:20px}.moments{gap:12px}}
+</style>
+<nav><strong><b>✦</b> Crimson Arcane</strong><a href="#apps">Apps</a><a href="#studio">Studio</a><a href="mailto:crimsonarcane2@gmail.com">Contact ↗</a></nav>
+<header><div><small>Independent app development startup</small><h1>Crimson<br><i>Arcane</i></h1><p>We build apps for work, creativity and play. Each one starts with a question worth exploring.</p><a class="cta" href="#apps">Explore the apps <span>↘</span></a></div><div class="art" aria-hidden="true"><canvas id="orb"></canvas></div></header>
+<div id="apps"><small>01 / The collection</small><h3>Explore <i>our apps.</i></h3></div><main></main>
+<p class="note">Android downloads are debug-signed test builds. They may conflict with Google Play installs. Mono for Windows is unsigned and requires 64-bit Windows 10 or 11 with .NET Framework 4.8.</p>
+
+
+<div class="story" id="studio"><small>02 / The studio</small><h3>Room to <i>experiment.</i></h3>
+<p class="lead">Crimson Arcane is an independent app development startup. We’re building a growing collection of software across different categories, from practical tools to experiments in how people create, learn and play.</p>
+<div class="moments">
+<div><b>01 &nbsp; / &nbsp; Everyday tools</b><h4>Give time back.</h4><p>We look for the little routines that eat up a day. If a task keeps sending someone between three screens and a spreadsheet, there’s probably an app idea in there.</p></div>
+<div><b>02 &nbsp; / &nbsp; Creative software</b><h4>Make a start easier.</h4><p>We’re interested in the gap between having an idea and making the first rough version. What would help someone try a few directions before committing to one?</p></div>
+<div><b>03 &nbsp; / &nbsp; New experiences</b><h4>Follow curiosity.</h4><p>Sometimes a project begins with a gesture, a sound or a new way to see information. We want space to try those ideas and see which ones people keep coming back to.</p></div></div></div>
+<div class="story lab"><div><small>03 / Inside the studio</small><h3>Where <i>AI</i> <br>fits in.</h3><div class="signal" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i><i style="--n:10"></i><i style="--n:11"></i><i style="--n:12"></i><i style="--n:13"></i><i style="--n:14"></i><i style="--n:15"></i><i style="--n:16"></i><i style="--n:17"></i><i style="--n:18"></i><i style="--n:19"></i><i style="--n:20"></i><i style="--n:21"></i><i style="--n:22"></i><i style="--n:23"></i><i style="--n:24"></i><i style="--n:25"></i><i style="--n:26"></i><i style="--n:27"></i><i style="--n:28"></i><i style="--n:29"></i><i style="--n:30"></i><i style="--n:31"></i><i style="--n:32"></i><i style="--n:33"></i><i style="--n:34"></i><i style="--n:35"></i><i style="--n:36"></i><i style="--n:37"></i></div></div>
+<div><h4>Challenge the first idea</h4><p>We use AI to explore different ways of solving the same problem. Asking an assistant to find the confusing step in a first draft can change the whole design before we write any code.</p>
+<h4>Prototype and compare</h4><p>Coding assistants help us turn sketches into working prototypes. Once we can try two versions side by side, it’s easier to spot which one takes fewer taps or explains itself more clearly.</p>
+<h4>Check the details</h4><p>AI helps us trace bugs and think through edge cases, like a connection dropping halfway through a save. The developer reviews the code and makes the final call on each release.</p></div></div>
+<div class="story details"><small>04 / Studio principles</small><h3>Questions we <i>keep asking.</i></h3>
+<details open><summary>What should someone be able to do in the first minute?</summary><p>Every app needs a clear starting point. We’d like someone opening it for the first time to accomplish one useful thing while they’re still getting their bearings.</p></details>
+<details><summary>Does this feature need to exist?</summary><p>Every new control asks for a little more attention. Sometimes a better default, a clearer label or an undo button solves the problem without another settings screen.</p></details>
+<details><summary>What makes an idea worth building next?</summary><p>A recurring frustration is a good clue. So is a prototype we keep opening just for fun. We’re open to new categories, and we’d love to hear about a problem you wish an app could solve.</p><a href="mailto:crimsonarcane2@gmail.com?subject=App%20idea"><b>Share an idea ↗</b></a></details></div>
+<section id="creator"><img src="ben.jpg" alt="Benjamin Bedasi"><div><small>05 / Founder &amp; solo developer</small><h2>Benjamin <i>Bedasi</i></h2><p>I design, code and release every Crimson Arcane app. I bring over three years of experience building business software with C#, .NET, SQL Server and React to every new project.</p><a href="mailto:benjaminbedasi@outlook.com"><b>Get in touch ↗</b></a></div></section>
+<footer><strong>© Crimson Arcane</strong><a href="https://benjaminbedasi.github.io/CrimsonArcanePrivacyPolicy/">Privacy policy ↗</a><a href="#">Back to top ↑</a></footer>
+<script>
+const apps=[
+['Moss & Stones','garden','MossAndStones5','Tend a tiny floating garden at your own pace. Plant a tree by the pond, extend the island and rotate the view to find the perfect spot for each stone.','Garden detail','Full game screen'],
+['Candy Smash','candy','CandySmash0','Swap sweets on an eight-by-eight board and hit the score target before your moves run out. Line up a cascade to clear several matches in one turn.','Board illustration','Match illustration'],
+['Mono','mono','Mono','Play music stored on your phone or PC. Browse folders, build playlists and keep favourites close. On Android, control playback from your home screen.','Vinyl illustration','Waveform illustration']]
+apps.forEach(([name,cls,file,desc,a,b],j)=>{
+const card=document.createElement('article')
+card.innerHTML=`<figure></figure><div class="row"><h2>${name}</h2><button aria-label="Switch ${name} preview">→</button></div><small>0${j+1} / ${['Garden sim','Match three','Music player'][j]}</small><p>${desc}</p><aside><a class="link" download href="${file}.apk">Android APK ↓</a>${j===2?'<a class="link" download href="Mono.exe">Windows EXE ↓</a>':''}</aside>`
+document.querySelector('main').append(card)
+let alt=false
+function draw(){
+const f=card.querySelector('figure')
+f.className=cls+(alt?' full':'')
+const gems=Array.from({length:64},(_,i)=>{let k=(i*5+Math.floor(i/8)*2+Math.floor(i/3))%6;if(alt&&i>=26&&i<=30)k=0;return `<i class="gem g${k}" style="--c:${['#ff324d','#51e9ff','#ffec37','#be74ff','#78fb66','#ff8a24'][k]};${alt&&i>=26&&i<=30?'outline:3px solid white':''}"></i>`}).join('')
+f.innerHTML=[`<img src="garden.png" alt="Moss and Stones island garden">`,`<div class="board">${gems}</div>`,alt?'<div class="wave">'+Array.from({length:44},(_,i)=>`<i style="height:${10+80*Math.abs(Math.sin(i*.3)*Math.cos(i*1.7))}%"></i>`).join('')+'</div>':'<div class="disc">MONO</div>'][j]+`<em aria-live="polite">${alt?b:a} · ${alt?2:1}/2</em>`
+}
+card.querySelector('button').onclick=()=>{alt=!alt;draw()};draw()
+})
+
+const canvas=document.querySelector('#orb'),ctx=canvas.getContext('2d'),motion=matchMedia('(prefers-reduced-motion: reduce)')
+let target=0,angle=0,frame,visible=true
+canvas.onpointermove=e=>target=(e.offsetX/canvas.clientWidth-.5)*3
+canvas.onpointerleave=()=>target=0
+function draw(t=0){
+ const n=Math.round(canvas.clientWidth*Math.min(devicePixelRatio,2))
+ if(!n)return
+ if(canvas.width!==n||canvas.height!==n){canvas.width=n;canvas.height=n}
+ ctx.setTransform(n/600,0,0,n/600,n/2,n/2)
+ ctx.clearRect(-300,-300,600,600)
+ ctx.rotate(.59)
+ angle+=(target-angle)*.06
+ const phase=t*.00076+angle
+ function dot(x,y,r,color,alpha){ctx.globalAlpha=alpha;ctx.fillStyle=color;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill()}
+ for(let i=0;i<190;i++)dot(Math.sin(i*73)*196,Math.sin(i*31+phase*.16)*244,1+i%3*.35,'#ff73ad',.16+.12*Math.sin(i+phase))
+ ctx.globalCompositeOperation='lighter'
+ const beads=[]
+ for(let i=0;i<=240;i++){
+ const a=i*.054+phase,x=101*Math.cos(a),y=(i-120)*2.26,z=Math.sin(a),fade=Math.min(1,i/15,(240-i)/15)
+ if(i%6===0)for(let j=-9;j<=9;j++)dot(x*j/10,y,1.65,j<0?'#ff498d':'#c996ff',fade*.62)
+ for(const sign of [-1,1])beads.push([x*sign,y,z*sign,sign===1?'#ff357e':'#aa79ff',fade])
+ }
+ beads.sort((a,b)=>a[2]-b[2])
+ for(const [x,y,z,c,f] of beads){const r=2.65+z*1.12,k=f*(.67+.32*z);dot(x,y,r*4,c,k*.038);dot(x,y,r*1.9,c,k*.16);dot(x,y,r,c,k);dot(x,y,r*.45,'#ffedfb',k*.92)}
+ ctx.globalCompositeOperation='source-over';ctx.globalAlpha=1
+ if(visible&&!motion.matches)frame=requestAnimationFrame(draw)
+}
+function sync(){cancelAnimationFrame(frame);if(visible)draw(motion.matches?0:performance.now())}
+new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()}).observe(canvas)
+motion.addEventListener('change',sync);addEventListener('resize',sync);sync()
+</script></html>
